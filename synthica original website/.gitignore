@@ -1,0 +1,16 @@
+# System files
+.DS_Store
+
+# Build files
+.next/
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Editor directories
+.vscode/
+.idea/
